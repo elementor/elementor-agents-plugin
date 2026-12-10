@@ -4,7 +4,6 @@ Edit skill content **only in this folder**. On each PR, CI copies these skills i
 
 Skills:
 
-- `connect-site` — MCP connection via **Elementor → Elementor MCP** in wp-admin (no bundled connector)
 - `plan-site` — site plan and draft setup
 - `html-to-elementor` — HTML/CSS to native Elementor
 - `figma-to-elementor` — Figma frames to Elementor (needs Figma MCP)

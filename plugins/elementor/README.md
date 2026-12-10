@@ -27,23 +27,19 @@ On that page: turn MCP on, copy the server URL, and follow the **connection step
 
 Use the install snippet or steps the page shows for your agent (including local config files when the page names them). If a password was shared in chat by mistake, revoke it on the MCP page and create a new one.
 
-Ask Claude to **connect my Elementor site** to walk through it with the `connect-site` skill. You need a WordPress site with Elementor first.
 
 ## Skills
 
 | Skill | What it does |
 | --- | --- |
-| `connect-site` | Connect MCP, check the connection, troubleshoot auth and reachability |
 | `plan-site` | Plan a site or redesign, then build drafts after you approve |
 | `html-to-elementor` | Rebuild HTML/CSS or a page URL as native Elementor elements |
 | `figma-to-elementor` | Build from Figma frames using your design tokens |
 
 ## Example prompts
 
-- "Connect my Elementor site: https://example.elementor.cloud"
 - "Plan a bakery website with home, menu, about, and contact."
 - "Convert this HTML into native Elementor using my design system."
-- "Is my Elementor site connected?"
 
 ## Data and privacy
 
