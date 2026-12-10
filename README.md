@@ -7,7 +7,6 @@ Plan your website and build native, editable Elementor pages by chatting with yo
 - **Plan a site:** describe your business and get a site plan (pages, sections, design system), then let the agent build it after you approve.
 - **Convert HTML or a web page:** turn HTML/CSS, a page URL, or a short list of pages into native Elementor elements.
 - **Build from Figma:** turn Figma frames into Elementor pages that use your design tokens.
-- **Connect and troubleshoot:** get guided through connecting your site, and fix common connection problems.
 
 Pages are saved as drafts unless you ask to publish.
 
@@ -34,11 +33,9 @@ To install from a file instead, download the latest zip from [Releases](https://
 
 1. In wp-admin, open **Elementor → Elementor MCP** (`/wp-admin/admin.php?page=elementor-mcp`).
 2. Turn MCP on and follow the connection steps that page shows for your agent.
-3. Ask your agent: *"Connect my Elementor site"*. It walks you through the setup and checks the connection.
 
 ## Example prompts
 
-- "Connect my Elementor site: https://example.com"
 - "Plan a bakery website with home, menu, about, and contact pages."
 - "Rebuild https://example.com/about as an Elementor page."
 - "Convert this HTML into native Elementor using my design system."

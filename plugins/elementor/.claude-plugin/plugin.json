@@ -2,7 +2,7 @@
   "name": "elementor",
   "displayName": "Elementor",
   "version": "1.0.0",
-  "description": "Plan your Elementor site and build native, editable pages from a plan, HTML, or Figma. Includes skills that guide you to connect your site's Elementor MCP server in your agent host",
+  "description": "Plan your Elementor site and build native, editable pages from a plan, HTML, or Figma. Connect your site's Elementor MCP server in your agent host first",
   "author": {
     "name": "Elementor",
     "url": "https://elementor.com"

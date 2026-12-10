@@ -47,8 +47,8 @@ Version comes from `plugins/elementor/.claude-plugin/plugin.json` (`version` fie
 
 1. Run `./scripts/build.sh claude`.
 2. In Claude Desktop or claude.ai: **Customize > Plugins > Upload plugin** → choose `dist/elementor-<version>.zip`.
-3. Connect MCP using the `connect-site` skill (Application Password in the host UI).
-4. Or load the plugin locally: `./scripts/sync-skills.sh` then `claude --plugin-dir ./plugins/elementor`, then add MCP per the skill.
+3. Connect MCP from **Elementor → Elementor MCP** in wp-admin, following the steps that page shows for your agent.
+4. Or load the plugin locally: `./scripts/sync-skills.sh` then `claude --plugin-dir ./plugins/elementor`, then connect MCP the same way.
 
 ## Release builds
 
@@ -69,11 +69,11 @@ Edit `plugins/elementor/.claude-plugin/plugin.json`, README, or `assets/`, bump 
 
 ### MCP vs this repo
 
-MCP is served by **Elementor on the user’s site**. This repo publishes a **skills-only** plugin; connection is documented in `connect-site`, not bundled as `mcpServers`.
+MCP is served by **Elementor on the user’s site**. This repo publishes a **skills-only** plugin. The user connects from the Elementor MCP page in wp-admin. MCP is not bundled as `mcpServers`.
 
 ## Codex today
 
-`./scripts/build.sh codex` writes the same four skills into `dist/codex/elementor-<version>/skills/`. Install by copying or symlinking into `~/.codex/skills/`. Codex uses the same `SKILL.md` frontmatter shape; no `.mcp.json` in that export yet (connection is still via Codex MCP config).
+`./scripts/build.sh codex` writes the same three skills into `dist/codex/elementor-<version>/skills/`. Install by copying or symlinking into `~/.codex/skills/`. Codex uses the same `SKILL.md` frontmatter shape; no `.mcp.json` in that export yet (connection is still via Codex MCP config).
 
 ## Cursor and other platforms (planned)
 

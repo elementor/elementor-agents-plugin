@@ -61,7 +61,7 @@ Install: copy the skills/ folder into your Codex skills path, e.g.
   cp -R skills/* ~/.codex/skills/
 
 Or symlink each skill:
-  ln -sf $(pwd)/skills/connect-site ~/.codex/skills/connect-site
+  ln -sf $(pwd)/skills/plan-site ~/.codex/skills/plan-site
 
 Edit the canonical sources in the monorepo under packages/elementor-skills/.
 EOF
